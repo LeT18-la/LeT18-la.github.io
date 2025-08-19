@@ -1,0 +1,762 @@
+
+.hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+  color: #FFF9F9;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 43px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  position: relative; 
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #FFF9F9;
+  text-decoration: none;
+  padding: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #FFF9F9; 
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  transform: scale(1.1);
+  color: #FFF9F9;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a.activo {
+  position: relative;
+}
+
+.nav-links a.activo::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  bottom: 5px;
+  width: 80%;
+  height: 3px;
+  background-color: #FFF9F9;
+}
+
+
+.hero-content {
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 90px;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 0;
+  color: #FFF9F9;
+}
+
+.slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  height: 711px; 
+  z-index: 0;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.slider-track {
+  display: flex;
+  width: calc(1440px * 12);
+  animation: scrollSlider 72s linear infinite;
+}
+
+.slide {
+  min-width: 1440px;
+  height: 711px;
+  flex-shrink: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: 711px;
+  object-fit: cover;
+}
+
+@keyframes scrollSlider {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-8640px); }
+}
+
+.lampara {
+  display: flex;
+  justify-content: center;
+  padding: 25px 0;
+}
+
+.lampara-img {
+  width: 87px;
+  height: 79px;
+}
+
+.reproductor-musica {
+  display: flex;
+  justify-content: center;  /* centra horizontalmente */
+  align-items: center;      /* centra verticalmente (si hace falta) */
+  margin: 50px;           /* espacio arriba y abajo */
+}
+
+.reproductor-musica iframe {
+  display: block;
+  margin: 0 auto;           /* asegura que quede centrado */
+  width: 250px;             /* ancho fijo */
+  height: 40px;             /* alto fijo */
+  border: none;             /* sin borde */
+}
+
+.titulo-galeria {
+  font-family:'Playfair Display', sans-serif;
+  font-weight: 500;
+  font-size: 45px;
+  color: #C07F5D;
+  text-align: center;
+  margin-top: 18px;
+  margin-bottom: 38px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* tres columnas */
+  gap: 40px;
+  padding: 50px 80px;
+  justify-items: center;
+  background-color: #F4F1EA; /* Fondo general */
+}
+
+.galeria-columna {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+
+.galeria-obras {
+  display: flex;
+  justify-content: center;
+  gap: 58px;
+  padding: 80px 47px;
+  flex-wrap: wrap;
+}
+
+.columna-obras {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.obra {
+  position: relative;
+  width: 379px;
+  height: 273px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Imagen de la obra */
+.obra img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.obra img.bottom {
+  object-position: bottom; /* estas específicas abajo */
+}
+
+/* Escala ligera al pasar mouse */
+.obra img:hover {
+  transform: scale(1.05);
+  opacity: 0.3; /* Imagen se atenúa al hover */
+}
+
+/* Overlay con título y texto al pasar mouse */
+.obra .info-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  border-radius: 8px;
+  background-color: rgba(247, 244, 236, 0.9);
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Mostrar overlay al hover */
+.obra:hover .info-text {
+  opacity: 1;
+}
+
+/* Título de la obra */
+.obra .info-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600; /* semibold */
+  font-size: 26px;
+  color: #C07F5D;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Texto debajo del título */
+.obra .info-text p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300; /* light */
+  font-size: 16px;
+  color: #3E2C24;
+  text-align: center;
+  margin: 0;
+}
+
+
+.detalle-obra {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #3E2C24;
+  text-align: center;
+  margin-top: -24px;
+}
+
+.banner-grito {
+  width: 100%;
+  max-width: 1439.69px;
+  height: 337px;
+  margin: 0 auto;
+  position: relative;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 80px; 
+}
+
+.imagen-banner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.imagen-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay-grito {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* opacidad */
+  z-index: 1;
+}
+
+.frases {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  color: #FFF9F9;
+  z-index: 2;
+  max-width: 60%;
+  text-align: left;
+
+}
+
+.frases h2 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 45px;
+  margin: 0;
+}
+
+.frases p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 23px;
+  margin-top: 12px;
+}
+
+.boton-regresar {
+  text-align: center;   /* ahora queda centrado */
+  margin: 55px 0;       /* espacio arriba, pero no a los lados */
+}
+
+.btn-regresar {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #C07F5D;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 590;
+  font-size: 17px;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-regresar:hover {
+  background-color: #A66849;
+  transform: scale(1.05);
+} 
+
+
+/* --- FOOTER --- */
+.footer {
+  padding: 30px 50px;
+  background-color: #F4F1EA;
+}
+
+.footer-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.footer-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 19px;
+  color: #C07F5D;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  padding: 15px 19px;
+  transition: transform 0.3s ease;
+}
+
+.footer-btn:hover {
+  transform: scale(1.1);
+}
+
+.footer-btn::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C07F5D;
+  transition: width 0.3s ease;
+}
+
+.footer-btn:hover::after {
+  width: 100%;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 19px;
+  color: #C07F5D;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 12px; 
+  transition: transform 0.3s ease;
+}
+
+.footer-links a:hover {
+  transform: scale(1.1);
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C07F5D;
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Tablets / pantallas medianas */
+@media (max-width: 992px) {
+  .hero-content h1 { font-size: 60px; }
+  .navbar { padding: 20px 30px; }
+  .nav-links { gap: 25px; }
+  .slide, .slider img { height: 500px; }
+  .lampara-img { width: 70px; height: 65px; }
+  .titulo-galeria { font-size: 35px; }
+  .galeria { grid-template-columns: repeat(2, 1fr); padding: 40px 30px; }
+  .obra { width: 280px; height: 200px; }
+  .obra .info-text h3 { font-size: 22px; }
+  .obra .info-text p { font-size: 14px; }
+  .frases { left: 40px; max-width: 70%; }
+  .frases h2 { font-size: 35px; }
+  .frases p { font-size: 20px; }
+  .banner-grito { height: 250px; }
+  .btn-regresar { font-size: 15px; padding: 10px 20px; }
+  .footer-bottom { flex-direction: column; gap: 20px; }
+}
+@media (max-width: 576px) {
+  .hero-content h1 { font-size: 40px; }
+  .navbar { flex-direction: column; align-items: flex-start; padding: 15px 20px; gap: 10px; }
+  .nav-links { flex-direction: column; gap: 15px; }
+  .slide, .slider img { height: 300px; }
+  .lampara-img { width: 50px; height: 45px; }
+  .titulo-galeria { font-size: 28px; }
+  .galeria { grid-template-columns: 1fr; padding: 30px 20px; }
+  .obra { width: 100%; max-width: 250px; height: 180px; }
+  .obra .info-text h3 { font-size: 18px; }
+  .obra .info-text p { font-size: 12px; }
+  .frases { left: 20px; max-width: 80%; }
+  .frases h2 { font-size: 28px; }
+  .frases p { font-size: 16px; }
+  .banner-grito { height: 180px; }
+  .btn-regresar { font-size: 14px; padding: 8px 15px; }
+  .footer-bottom { flex-direction: column; gap: 15px; }
+
+}
+
+.ia-widget {
+  position: fixed; /* Se mueve con el scroll */
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Botón IA */
+.ia-btn {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 14px 20px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Zoom al hover */
+.ia-btn:hover {
+  transform: scale(1.1);
+  background-color: #A66849;
+}
+
+/* Panel de chat oculto inicialmente */
+.ia-chat {
+  display: none;
+  position: fixed; /* Se mantiene visible al hacer scroll */
+  bottom: 70px;   /* Arriba del botón */
+  right: 20px;
+  width: 320px;
+  max-height: 450px;
+  background-color: #FFF9F9;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 10000;
+}
+
+/* Header del chat */
+.ia-chat-header {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+}
+
+.ia-chat-header h4 {
+  margin: 0;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.ia-close {
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Body del chat */
+.ia-chat-body {
+  padding: 15px;
+  font-size: 14px;
+  color: #3E2C24;
+  max-height: 300px; /* Más espacio para el contenido */
+  overflow-y: auto;
+}
+
+.ia-chat-body input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #C07F5D;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Footer del chat */
+.ia-chat-footer {
+  padding: 10px 15px;
+  text-align: right;
+}
+
+.ia-chat-footer button {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 600;
+  cursor: not-allowed;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Animación de aparición */
+.ia-chat.show {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- RESPONSIVE PARA MÓVILES --- */
+@media (max-width: 576px) {
+  .ia-widget {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .ia-chat {
+    width: 90%;       /* Más ancho pero adaptable */
+    max-height: 400px;
+    bottom: 70px;
+    right: 5%;
+  }
+
+  .ia-chat-body {
+    max-height: 250px;
+  }
+
+  .ia-chat-header h4 {
+    font-size: 16px;
+  }
+
+  .ia-btn {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+
+/* --- MODO OSCURO GENERAL --- */
+
+#darkModeToggle {
+  position: fixed;
+  bottom: 80px; /* justo encima del botón IA */
+  right: 20px;
+  z-index: 9999;
+  padding: 12px 20px; /* mismo tamaño que el botón IA */
+  font-size: 18px;
+  border-radius: 25px;
+  border: none;
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+body.dark-mode {
+  background-color: #1E1E1E; /* fondo general oscuro */
+  color: #F4F1EA; /* texto general claro */
+  transition: all 0.3s ease;
+}
+
+/* Navbar */
+body.dark-mode .nav-links a {
+  color: #F4F1EA;
+}
+
+/* Slider overlay */
+body.dark-mode .slider::before {
+  background-color: rgba(0,0,0,0.7);
+}
+
+/* Footer */
+body.dark-mode .footer {
+  background-color: #2C2C2C;
+}
+
+body.dark-mode .footer-links a,
+body.dark-mode .footer-btn {
+  color: #F4F1EA;
+}
+
+/* Panel IA chat */
+body.dark-mode .ia-chat {
+  background-color: #2C2C2C;
+  color: #F4F1EA;
+}
+
+body.dark-mode .ia-chat-header {
+  background-color: #C07F5D; /* manteniendo tu color distintivo */
+  color: #FFF9F9;
+}
+
+body.dark-mode .ia-chat-body input {
+  background-color: #1E1E1E;
+  color: #F4F1EA;
+  border: 1px solid #C07F5D;
+}
+
+body.dark-mode .galeria-title,
+body.dark-mode .galeria h2 {
+  color: #FFF9F9;
+}
+
+/* Tarjetas / overlays de las obras */
+body.dark-mode .obra .info-text {
+  background-color: rgba(192, 127, 93, 0.9); /* semitransparente #C07F5D */
+  color: #FFF9F9;
+}
+
+body.dark-mode .obra .info-text h3,
+body.dark-mode .obra .info-text p {
+  color: #FFF9F9;
+}
+
+/* Botón regresar */
+body.dark-mode .btn-regresar {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+}
+
+/* Frases banner */
+body.dark-mode .frases h2,
+body.dark-mode .frases p {
+  color: #FFF9F9;
+}
+
+/* Mantener el botón IA Enviar visible */
+body.dark-mode .ia-chat-footer button {
+  background-color: #FFF9F9;
+  color: #C07F5D;
+  cursor: pointer;
+}
+
+/* Ajuste de textos dentro de overlays que sean legibles */
+body.dark-mode .detalle-obra {
+  color: #F4F1EA;
+}
+
+/* Imágenes de obras atenuadas ligeramente al pasar el modo oscuro */
+body.dark-mode .obra img {
+  filter: brightness(0.8);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+/* Transiciones suaves para todos los cambios */
+body.dark-mode .obra,
+body.dark-mode .tarjeta,
+body.dark-mode .overlay,
+body.dark-mode .ia-btn,
+body.dark-mode .btn-regresar {
+transition: all 0.3s ease;
+}

@@ -1,0 +1,974 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.biblioteca-banner {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+}
+
+.fondo-biblioteca {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Encabezado */
+.hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 43px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+  transition: none; /* El logo no tendrá zoom */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  position: relative; 
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #FFF9F9;
+  text-decoration: none;
+  padding: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: 0; 
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #FFF9F9; 
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  transform: scale(1.1);
+  color: #FFF9F9;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a.activo {
+  position: relative;
+}
+
+.nav-links a.activo::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  bottom: 5px;
+  width: 80%;
+  height: 2px;
+  background-color: #FFF9F9; /* Color del activo */
+}
+
+.reproductor-musica {
+  display: flex;
+  justify-content: center;  /* centra horizontalmente */
+  align-items: center;      /* centra verticalmente (si hace falta) */
+  margin: 50px;           /* espacio arriba y abajo */
+}
+
+.reproductor-musica iframe {
+  display: block;
+  margin: 0 auto;           /* asegura que quede centrado */
+  width: 250px;             /* ancho fijo */
+  height: 40px;             /* alto fijo */
+  border: none;             /* sin borde */
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.texto-biblioteca {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  width: 90%;
+}
+
+.titulo-bienvenida {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: 35px;
+  color: #FFF9F9;
+  margin-bottom: 10px;
+}
+
+.subtitulo-bienvenida {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: #FFF9F9; 
+  margin: 0;
+}
+
+.boton-regresar {
+  text-align: left;   /* lo manda a la izquierda */
+  margin: 55px 85px;  /* espacio desde arriba y desde el borde izquierdo */
+}
+
+.btn-regresar {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #C07F5D;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-regresar:hover {
+  background-color: #A66849;
+  transform: scale(1.05);
+}
+
+.lampara {
+  display: flex;
+  justify-content: center;
+  margin-top: -110px;  /* súbela hacia arriba */
+  margin-bottom: 5px; 
+}
+
+.lampara-img {
+  width: 87px;
+  height: 79px;
+}
+
+.novedades {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 900px;
+  margin-bottom: 70px; 
+  padding: 0 20px;
+}
+
+.novedad-card-link {
+  display: block;
+  text-decoration: none; /* quita subrayado */
+  color: inherit;        /* mantiene el color original del texto */
+  cursor: pointer;
+}
+
+.titulo-novedades {
+  font-family: 'Playfair Display', serif;
+  font-weight: 650;
+  font-style: italic; 
+  font-size: 36px;
+  color: #C07F5D;
+  display: inline-block;
+  position: relative;
+  margin-top: 70px;
+  margin-bottom: 20px;
+}
+
+.titulo-novedades::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #C07F5D;
+  margin-top: 3px;
+}
+
+.texto-novedades {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400; /* regular */
+  font-size: 17px;
+  color: #3E2C24;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.fondo-biblioteca {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.1s linear; 
+  will-change: transform; 
+}
+
+.fila-novedades {
+  display: flex;
+  flex-wrap: nowrap;
+  margin-left: 97px;
+  gap: 40px;
+}
+
+.novedad-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centramos el contenido */
+  width: 270px; /* un poco más ancho para aire interno */
+  padding: 15px; 
+  background: #fff; 
+  border-radius: 8px; 
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 426px; /* altura mínima para todas las tarjetas */
+}
+
+/* Efecto hover */
+.novedad-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.novedad-img-container {
+  width: 230px;
+  height: 337px; /* todas las imágenes tendrán esta medida */
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff; /* fondo neutro para portadas con transparencia */
+}
+
+.novedad-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* recorta para que todas tengan la misma proporción */
+  object-position: center; /* centrado perfecto */
+  border-radius: 6px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* Etiqueta */
+.novedad-etiqueta {
+  position: absolute;
+  top: -33px;
+  left: 0;
+  background-color: #C07F5D;
+  color: white;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 5px 15px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  white-space: nowrap;
+  margin-bottom: 5px;
+  transition: transform 0.3s ease;
+}
+
+/* Hover sincronizado */
+.novedad-card:hover .novedad-img-container img,
+.novedad-card:hover .novedad-etiqueta,
+.novedad-card:hover .novedad-titulo-libro,
+.novedad-card:hover .novedad-autor,
+.novedad-card:hover .novedad-texto {
+  transform: scale(1.05);
+}
+
+.novedad-titulo-libro {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400; /* Solo italic, no bold */
+  font-size: 20px;
+  text-align: center; 
+  margin: 10px 0 5px 0;
+  line-height: 1.2;
+  font-size: 17px;
+  color: #3E2C24;
+}
+
+.novedad-autor {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300; /* Ligth */
+  font-size: 16px;
+  margin: 0 0 5px 0;
+  color: #3E2C24;
+}
+
+.novedad-texto {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400; /* Regular */
+  font-size: 13px;
+  color: #3E2C24;
+  margin: 0;
+}
+
+
+.categorias {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 70px;
+  justify-content: flex-start; 
+  padding-left: 50px;
+  align-items: stretch; 
+}
+
+.categoria-columna {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+  padding-left: 78px; 
+}
+
+.categoria-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 230px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 480px; 
+}
+
+.categoria-card-link {
+  display: block;
+  text-decoration: none; /* quita el subrayado */
+  color: inherit;        /* mantiene el color original */
+  cursor: pointer;
+}
+
+.categoria-card-link:hover .categoria-card {
+  transform: scale(1.02);
+  transition: transform 0.3s ease;
+}
+
+.categoria-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Imagen */
+.categoria-img-container {
+  width: 230px;
+  height: 337px;
+  overflow: hidden;
+  border-radius: 6px 6px 0 0;
+}
+
+.categoria-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.categoria-card:hover .categoria-img-container img {
+  transform: scale(1.05);
+}
+
+/* Rectángulo inferior */
+.categoria-info {
+  background-color: #D6D3CD;
+  width: 230px;
+  padding: 15px;
+  box-sizing: border-box;
+  text-align: center;
+  border-radius: 0 0 6px 6px;
+  height: 145px; 
+}
+
+.categoria-titulo {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #3E2C24;
+  margin: 0 0 8px 0;
+}
+
+.categoria-texto {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  color: #000000;
+  margin: 0;
+}
+
+/* Espacio entre libros en la misma columna */
+.espacio-categoria {
+  height: 55px;
+}
+
+.banner-tokyo {
+  position: relative;
+  width: 100%;
+  height: 300px; /* un poco más alto */
+  background-image: url("https://images.unsplash.com/photo-1722182877533-7378b60bf1e8?q=80&w=1107&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.overlay-tokyo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  box-sizing: border-box;
+}
+
+.texto-tokyo h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  font-weight: 600; /* semibold */
+  color: #FFFFFF;
+  padding-left: 60px;
+  margin: 0 0 12px 0;
+}
+
+.texto-tokyo p {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-style: italic;
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 1.3;
+  max-width: 800px;
+}
+
+.mas-leidos {
+  text-align: center;
+  margin-top: 60px; 
+  margin-bottom: 96px; 
+}
+
+.mas-leidos .titulo-novedades {
+  text-align: center;
+  margin-bottom: 15px; 
+}
+
+.mas-leidos .texto-novedades {
+  text-align: center;
+  margin: 0 auto; 
+  max-width: 900px; 
+  line-height: 1.5;
+}
+
+.segunda-fila {
+  margin-top: 120px;
+  margin-bottom: 100px;
+}
+
+.boton-regresar {
+  text-align: left;   /* lo manda a la izquierda */
+  margin: 55px 85px;  /* espacio desde arriba y desde el borde izquierdo */
+}
+
+.btn-regresar {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #C07F5D;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-regresar:hover {
+  background-color: #A66849;
+  transform: scale(1.05);
+} 
+
+
+.footer {
+  padding: 30px 50px;
+  background-color: #F4F1EA;
+}
+
+.footer-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.footer-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 19px;
+  color: #C07F5D;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  padding: 15px 19px;
+  transition: transform 0.3s ease;
+}
+
+.footer-btn:hover {
+  transform: scale(1.1);
+}
+
+.footer-btn::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C07F5D;
+  transition: width 0.3s ease;
+}
+
+.footer-btn:hover::after {
+  width: 100%;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 19px;
+  color: #C07F5D;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 12px; 
+  transition: transform 0.3s ease;
+}
+
+.footer-links a:hover {
+  transform: scale(1.1);
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C07F5D;
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social img {
+  width: 28px;
+  height: 28px;
+}
+
+/* 📱 Responsivo */
+@media (max-width: 1024px) {
+  .fila-novedades {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+    gap: 25px;
+  }
+
+  .categorias {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .categoria-columna {
+    padding-left: 0;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Navbar en columna */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .texto-biblioteca {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .titulo-bienvenida {
+    font-size: 26px;
+  }
+
+  .subtitulo-bienvenida {
+    font-size: 18px;
+  }
+
+  .fila-novedades {
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    gap: 30px;
+  }
+
+  .novedad-card {
+    width: 85%;
+  }
+
+  .categorias {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .categoria-card {
+    width: 85%;
+    height: auto;
+  }
+
+  .overlay-tokyo {
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .texto-tokyo h2 {
+    padding-left: 0;
+    font-size: 18px;
+  }
+
+  .texto-tokyo p {
+    font-size: 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo-bienvenida {
+    font-size: 22px;
+  }
+
+  .subtitulo-bienvenida {
+    font-size: 16px;
+  }
+
+  .titulo-novedades {
+    font-size: 24px;
+  }
+
+  .texto-novedades {
+    font-size: 15px;
+  }
+
+  .novedad-card, .categoria-card {
+    width: 100%;
+    margin: 0 10px;
+  }
+
+  .btn-regresar {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}
+
+
+.ia-widget {
+  position: fixed; /* Se mueve con el scroll */
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Botón IA */
+.ia-btn {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 14px 20px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Zoom al hover */
+.ia-btn:hover {
+  transform: scale(1.1);
+  background-color: #A66849;
+}
+
+/* Panel de chat oculto inicialmente */
+.ia-chat {
+  display: none;
+  position: fixed; /* Se mantiene visible al hacer scroll */
+  bottom: 70px;   /* Arriba del botón */
+  right: 20px;
+  width: 320px;
+  max-height: 450px;
+  background-color: #FFF9F9;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 10000;
+}
+
+/* Header del chat */
+.ia-chat-header {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+}
+
+.ia-chat-header h4 {
+  margin: 0;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.ia-close {
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Body del chat */
+.ia-chat-body {
+  padding: 15px;
+  font-size: 14px;
+  color: #3E2C24;
+  max-height: 300px; /* Más espacio para el contenido */
+  overflow-y: auto;
+}
+
+.ia-chat-body input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #C07F5D;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Footer del chat */
+.ia-chat-footer {
+  padding: 10px 15px;
+  text-align: right;
+}
+
+.ia-chat-footer button {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 600;
+  cursor: not-allowed;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Animación de aparición */
+.ia-chat.show {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- RESPONSIVE PARA MÓVILES --- */
+@media (max-width: 576px) {
+  .ia-widget {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .ia-chat {
+    width: 90%;       /* Más ancho pero adaptable */
+    max-height: 400px;
+    bottom: 70px;
+    right: 5%;
+  }
+
+  .ia-chat-body {
+    max-height: 250px;
+  }
+
+  .ia-chat-header h4 {
+    font-size: 16px;
+  }
+
+  .ia-btn {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+
+/* Botón modo oscuro */
+.darkmode-widget {
+  position: fixed;
+  bottom: 90px; /* encima del botón IA */
+  right: 30px;
+  z-index: 1000;
+}
+
+.darkmode-btn {
+  background-color: #C07F5D;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 12px 25px;
+  border-radius: 26px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.darkmode-btn:hover {
+  background-color: #A66849;
+  transform: scale(1.05);
+}
+
+/* Modo oscuro */
+body.darkmode {
+  background-color: #1E1E1E;
+  color: #F4F1EA;
+}
+
+body.darkmode .texto-biblioteca h2,
+body.darkmode .subtitulo-bienvenida,
+body.darkmode .categoria-titulo,
+body.darkmode .categoria-texto,
+body.darkmode .titulo-novedades,
+body.darkmode .texto-novedades {
+  color: #F4F1EA;
+}
+
+body.darkmode .novedad-titulo-libro,
+body.darkmode .novedad-autor,
+body.darkmode .novedad-texto {
+  color: #3E2C24;
+}
+
+
+body.darkmode .overlay,
+body.darkmode .overlay-tokyo {
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+body.darkmode .categoria-info {
+  background-color: #3E3E3E;
+  color: #3E2C24 !important;
+}
+body.darkmode .btn-regresar {
+  background-color: #5A4B3D;
+  color: #F4F1EA;
+}
+
+body.darkmode .btn-regresar:hover {
+  background-color: #45372B;
+}
+
+body.darkmode .footer {
+  background-color: #2C2C2C;
+  color: #F4F1EA;
+}
+
+body.darkmode .footer a {
+  color: #F4F1EA;
+}
+
+#darkmode-toggle {
+  background-color: transparent; /* o el color que quieras */
+  border: none;
+  cursor: pointer;
+  font-size: 24px; /* tamaño del ícono */
+  padding: 4px 6px; /* reduce el espacio alrededor del ícono */
+  border-radius: 4px; /* opcional, bordes suaves */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

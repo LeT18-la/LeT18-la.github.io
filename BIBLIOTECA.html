@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca - Léttre</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos-biblioteca.css">
+  <link rel="icon" type="img/icon"  href="https://img.freepik.com/vector-premium/diseno-icono-logotipo-cafe_586739-138.jpg">
+</head>
+<body>
+
+<section class="biblioteca-banner">
+  <img src="https://images.unsplash.com/photo-1588580000645-4562a6d2c839?w=1440&h=350&fit=crop" alt="Biblioteca" class="fondo-biblioteca">
+
+  
+  <div class="overlay"></div>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="https://pbs.twimg.com/media/GyrbIGPW4AE0Bda?format=png&name=4096x4096" alt="Logo">
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html.html">Inicio</a></li>
+        <li><a href="MENU.html">Menú</a></li>
+        <li><a href="GALERIA.html">Galería</a></li>
+        <li><a href="RESERVAS.html">Reservas</a></li>
+        <li><a href="#" class="activo">Biblioteca</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <div class="texto-biblioteca">
+    <h2 class="titulo-bienvenida">Bienvenidos a este rincón para detener el mundo</h2>
+    <h2 class="subtitulo-bienvenida">Entre estantes y palabras, comienza un tiempo distinto.</h2>
+  </div>
+</section>
+
+<section class="boton-regresar">
+  <a href="javascript:history.back()" class="btn-regresar">⟵ Regresar</a>
+</section>
+
+  <section class="lampara">
+     <img src="https://pbs.twimg.com/media/GyreVrqXYAg5fOf?format=png&name=large" alt="Ilustración lámpara" class="lampara-img">
+  </section>
+
+  <div class="reproductor-musica">
+   <iframe src="audio.html"></iframe>
+ </div>
+
+
+<section class="novedades">
+  <h2 class="titulo-novedades">Novedades</h2>
+  <p class="texto-novedades">
+    En Léttre, los cuentos son ventanas a otros mundos. Aquí una selección de autores y relatos recién llegados que expanden el arte de narrar.
+  </p>
+</section>
+
+<script>
+    window.addEventListener("scroll", function() {
+      const fondo = document.querySelector(".fondo-biblioteca");
+      let scroll = window.scrollY;
+      fondo.style.transform = `translateY(${scroll * 0.4}px)`; // Ajusta 0.4 para más o menos movimiento
+    });
+  </script>
+
+<div class="fila-novedades"> 
+
+  <!-- Libro 1 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/2d/3f/2d3ffa381a03476087d518a459cc13b7.jpg" alt="Mujer en punto cero">
+      </div>
+      <h3 class="novedad-titulo-libro">Mujer en punto cero</h3>
+      <p class="novedad-autor">Nawal El Saadawi (1975)</p>
+      <p class="novedad-texto">Autoras y autores que inspiran</p>
+    </div>
+  </a>
+
+  <!-- Libro 2 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://product-images.farmatodo.com/YEF0Lq97s2WsMNxSvRtbTOxNz1VfNUmTNggmJVo5HtYPr0XzQ5lfyyMIYPJ3K1-ScvngXl3Lx11VFRE3n_V0cJpLsor8qV3ulOaqOlSflxRWSBVr" alt="El camino más corto">
+      </div>
+      <h3 class="novedad-titulo-libro">El camino más corto</h3>
+      <p class="novedad-autor">Jean-Claude Carrière (2005)</p>
+      <p class="novedad-texto">Viajes y memorias</p>
+    </div>
+  </a>
+
+  <!-- Libro 3 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://cms.anagrama-ed.es/uploads/media/portadas/0001/15/3795684202a708af7f1ddb75a5481e4313b171b6.jpeg" alt="El dios de las pequeñas cosas">
+      </div>
+      <h3 class="novedad-titulo-libro">El dios de las pequeñas cosas</h3>
+      <p class="novedad-autor">Arundhati Roy (1997)</p>
+      <p class="novedad-texto">Autoras y autores que inspiran</p>
+    </div>
+  </a>
+
+  <!-- Libro 4 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://pdlibroscol.cdnstatics2.com/usuaris/libros/thumbs/f4cabf36-3a5a-447d-b1a5-50a34bb0f6f7/d_360_620/tokio-blues_9789584238870.webp" alt="Tokyo Blues">
+      </div>
+      <h3 class="novedad-titulo-libro">Tokyo Blues</h3>
+      <p class="novedad-autor">Haruki Murakami (1987)</p>
+      <p class="novedad-texto">Autoras y autores que inspiran</p>
+    </div>
+  </a>
+
+</div>
+
+<section class="novedades">
+  <h2 class="titulo-novedades">Novedades - Poesía y emociones</h2>
+  <p class="texto-novedades">
+    En Léttre, los cuentos son ventanas a otros mundos. Aquí una selección de autores y relatos recién llegados que expanden el arte de narrar:
+  </p>
+</section>
+
+<div class="fila-novedades"> 
+
+  <!-- Libro 1 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://i.pinimg.com/736x/cf/eb/0d/cfeb0df8aba169a9d3ebcde6f9686ee2.jpg" alt="Ariel">
+      </div>
+      <h3 class="novedad-titulo-libro">Ariel</h3>
+      <p class="novedad-autor">Sylvia Plath (1965)</p>
+      <p class="novedad-texto">Poesía y emociones</p>
+    </div>
+  </a>
+
+  <!-- Libro 2 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://i.pinimg.com/1200x/73/37/61/73376146ca7771903d0d946de6d4e91b.jpg" alt="Al faro">
+      </div>
+      <h3 class="novedad-titulo-libro">Al faro</h3>
+      <p class="novedad-autor">Virginia Woolf (1927)</p>
+      <p class="novedad-texto">Poesía y emociones</p>
+    </div>
+  </a>
+
+  <!-- Libro 3 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://www.penguinlibros.com/co/6255165-thickbox_default/poesia-completa.jpg" alt="Poesía completa">
+      </div>
+      <h3 class="novedad-titulo-libro">Poesía completa</h3>
+      <p class="novedad-autor">Alejandra Pizarnik</p>
+      <p class="novedad-texto">Poesía y emociones</p>
+    </div>
+  </a>
+
+  <!-- Libro 4 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Novedad</div>
+      <div class="novedad-img-container">
+        <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/c6/21/c6218e406c01f8f673f7e9aba2718a6b.jpg" alt="La campana de cristal">
+      </div>
+      <h3 class="novedad-titulo-libro">La campana de cristal</h3>
+      <p class="novedad-autor">Sylvia Plath (1963)</p>
+      <p class="novedad-texto">Poesía y emociones</p>
+    </div>
+  </a>
+
+</div>
+
+<section class="novedades">
+  <h2 class="titulo-novedades">Explora nuestras categorías</h2>
+  <p class="texto-novedades">
+    Temáticas destacadas para cada tipo de lector: desde lo emocional hasta lo imaginativo.
+  </p>
+</section>
+
+<section class="categorias">  
+
+  <!-- Primera columna -->
+  <div class="categoria-columna">
+    <!-- Libro 1 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_822137-CBT75970268497_042024-O-libro-orgullo-y-prejuicio-el-libro-de-bolsillo-literatura.webp" alt="Orgullo y prejuicio">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Clásicos que perduran</h3>
+          <p class="categoria-texto">Obras atemporales que siguen haciendo eco en cada generación.</p>
+        </div>
+      </div>
+    </a>
+
+    <div class="espacio-categoria"></div>
+
+    <!-- Libro 2 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://cms.anagrama-ed.es/uploads/media/portadas/0001/15/3795684202a708af7f1ddb75a5481e4313b171b6.jpeg" alt="El dios de las pequeñas cosas">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Autores que inspiran</h3>
+          <p class="categoria-texto">Voces únicas que conectan emociones, ideas y nuevos comienzos.</p>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Segunda columna -->
+  <div class="categoria-columna">
+    <!-- Libro 1 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/c6/21/c6218e406c01f8f673f7e9aba2718a6b.jpg" alt="La campana de cristal">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Poesía y emociones</h3>
+          <p class="categoria-texto">
+            Versos que no explican: revelan, tocan, duelen y consuelan.
+          </p>
+        </div>
+      </div>
+    </a>
+
+    <div class="espacio-categoria"></div>
+
+    <!-- Libro 2 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://www.loqueleo.com/co/uploads/2021/01/la-odisea-1.JPG" alt="La Odisea">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Viajes y memorias</h3>
+          <p class="categoria-texto">
+            Explora rutas reales e imaginarias. Cada historia es una transformación.
+          </p>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Tercera columna -->
+  <div class="categoria-columna">
+    <!-- Libro 1 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://i.pinimg.com/1200x/e2/2d/13/e22d13743b597fff1c0ca3c572b1a0e5.jpg" alt="Ficción ilustrada">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Ficción ilustrada</h3>
+          <p class="categoria-texto">
+            Donde las palabras se dibujan y los dibujos cuentan.
+          </p>
+        </div>
+      </div>
+    </a>
+
+    <div class="espacio-categoria"></div>
+
+    <!-- Libro 2 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://imagessl0.casadellibro.com/a/l/s5/80/9788418483080.webp" alt="Fantasía y aventura">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Fantasía y aventura</h3>
+          <p class="categoria-texto">
+            Universos mágicos, batallas épicas y viajes imposibles.
+          </p>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Cuarta columna -->
+  <div class="categoria-columna">
+    <!-- Libro 1 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_717162-MLU52524872567_112022-O.webp" alt="Filosofía suave">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Filosofía suave</h3>
+          <p class="categoria-texto">
+            Reflexiones que acompañan. Pensar puede ser también un acto de calma.
+          </p>
+        </div>
+      </div>
+    </a>
+
+    <div class="espacio-categoria"></div>
+
+    <!-- Libro 2 -->
+    <a href="CLASICOS QUE PERDURAN.html" class="categoria-card-link">
+      <div class="categoria-card">
+        <div class="categoria-img-container">
+          <img src="https://i.pinimg.com/736x/9c/69/4f/9c694f496ed7d64293b3d728d432b639.jpg" alt="Romance juvenil">
+        </div>
+        <div class="categoria-info">
+          <h3 class="categoria-titulo">Romance juvenil</h3>
+          <p class="categoria-texto">
+            Relaciones intensas, dilemas inolvidables y emociones jóvenes que marcan.
+          </p>
+        </div>
+      </div>
+    </a>
+  </div>
+
+</section>
+
+<section class="banner-tokyo">
+  <div class="overlay-tokyo">
+    <div class="texto-tokyo">
+      <h2>Tokyo Blues</h2>
+      <p>
+        Una herida que no se ve, pero que resuena en cada página. <br>
+        Solo Murakami pudo escribirla con tanta calma y desgarro.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="mas-leidos">
+  <h2 class="titulo-novedades">Libros más leídos</h2>
+  <p class="texto-novedades">
+    Historias que han marcado generaciones y siguen cautivando lectores en todo el mundo.
+  </p>
+</section>
+
+<div class="fila-novedades"> 
+
+  <!-- Libro 1 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkZUtSGCNDWFkOXL5nASWXJHBLCQcXx64oYObbYDRvGb3z4Ahjm8B7L3rDZ1DC3cI331hFg7ujkHmqtYQ3Z8TFR7MjJsyUxE3mpL_KtDN8yfCgbZxKWwiputIUbwJXRfrAanfUAPtOEw/s1600/1984.jpg" alt="1984">
+      </div>
+      <h3 class="novedad-titulo-libro">1984</h3>
+      <p class="novedad-autor">George Orwell (1949)</p>
+    </div>
+  </a>
+
+  <!-- Libro 2 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://cdn.kobo.com/book-images/2e2838e2-c2a3-49be-8c94-0a241b0be631/353/569/90/False/veinte-poemas-de-amor-y-una-cancion-desesperada-12.jpg" alt="Veinte poemas de amor y una canción desesperada">
+      </div>
+      <h3 class="novedad-titulo-libro">Veinte poemas de amor y una canción desesperada</h3>
+      <p class="novedad-autor">Pablo Neruda</p>
+    </div>
+  </a>
+
+  <!-- Libro 3 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://i.pinimg.com/736x/23/ad/78/23ad78dc0c33e45dc06f03664279ff02.jpg" alt="El principito">
+      </div>
+      <h3 class="novedad-titulo-libro">El principito</h3>
+      <p class="novedad-autor">Antoine de Saint-Exupéry</p>
+    </div>
+  </a>
+
+  <!-- Libro 4 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://www.elvirrey.com/imagenes/9788425/978842542331.GIF" alt="El hombre en busca de sentido">
+      </div>
+      <h3 class="novedad-titulo-libro">El hombre en busca de sentido</h3>
+      <p class="novedad-autor">Viktor Frankl</p>
+    </div>
+  </a>
+
+</div>
+
+<div class="fila-novedades segunda-fila">
+
+  <!-- Libro 1 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://pdlibroscol.cdnstatics2.com/usuaris/libros/thumbs/f4cabf36-3a5a-447d-b1a5-50a34bb0f6f7/d_360_620/tokio-blues_9789584238870.webp" alt="Tokyo Blues">
+      </div>
+      <h3 class="novedad-titulo-libro">Tokyo Blues</h3>
+      <p class="novedad-autor">Haruki Murakami</p>
+    </div>
+  </a>
+
+  <!-- Libro 2 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://cms.anagrama-ed.es/uploads/media/portadas/0001/23/thumb_22412_portadas_big.jpeg" alt="En el camino">
+      </div>
+      <h3 class="novedad-titulo-libro">En el camino</h3>
+      <p class="novedad-autor">Jack Kerouac</p>
+    </div>
+  </a>
+
+  <!-- Libro 3 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://proassets.planetadelibros.com.co/usuaris/libros/fotos/273/original/272521_portada_una-corte-de-alas-y-ruina_margara-averbach_201707251341.jpg" alt="Una corte de alas y ruina">
+      </div>
+      <h3 class="novedad-titulo-libro">Una corte de alas y ruina</h3>
+      <p class="novedad-autor">Sarah J. Maas</p>
+    </div>
+  </a>
+
+  <!-- Libro 4 -->
+  <a href="CLASICOS QUE PERDURAN.html" class="novedad-card-link">
+    <div class="novedad-card">
+      <div class="novedad-etiqueta">Más vendido</div>
+      <div class="novedad-img-container">
+        <img src="https://www.penguinlibros.com/co/2227124/boulevard-libro-1.jpg" alt="Boulevard">
+      </div>
+      <h3 class="novedad-titulo-libro">Boulevard</h3>
+      <p class="novedad-autor">Flor M. Salvador</p>
+    </div>
+  </a>
+
+</div>
+
+
+<section class="boton-regresar">
+  <a href="javascript:history.back()" class="btn-regresar">⟵ Regresar</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html.html" class="footer-btn inicio">Inicio</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="ACERCA DE LETTRE.html">Acerca de Léttre</a>
+      <a href="GALERIA.html">Galería</a>
+      <a href="MENU.html">Menú</a>
+      <a href="BIBLIOTECA.html">Biblioteca</a>
+      <a href="RESERVAS.html">Reservas</a>
+      <a href="ACERCA DE LETTRE.html">Política de Privacidad</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><img src="https://pbs.twimg.com/media/GyrW7MLXIAYQCMX?format=png&name=large" alt="Instagram"></a>
+      <a href="#"><img src="https://pbs.twimg.com/media/GyrW7M0XAAAgbgR?format=png&name=large" alt="Facebook"></a>
+    </div>
+  </div>
+
+</footer>
+
+<!-- Botón Modo Oscuro -->
+<div class="darkmode-widget">
+  <button class="darkmode-btn">🌙</button>
+</div>
+
+<!-- IA Widget -->
+<div class="ia-widget">
+  <button class="ia-btn">IA</button>
+
+  <div class="ia-chat">
+    <div class="ia-chat-header">
+      <h4>Mi IA</h4>
+      <span class="ia-close">&times;</span>
+    </div>
+    <div class="ia-chat-body">
+      <p>Bienvenido. Aquí inicia tu conversación (simulada).</p>
+      <input type="text" placeholder="Escribe algo..." disabled>
+    </div>
+    <div class="ia-chat-footer">
+      <button>Enviar</button>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  // Espera a que todo el contenido del DOM esté cargado
+  document.addEventListener('DOMContentLoaded', () => {
+    // Selecciona los elementos del widget
+    const iaBtn = document.querySelector('.ia-btn');
+    const iaChat = document.querySelector('.ia-chat');
+    const iaClose = document.querySelector('.ia-close');
+
+    // Mostrar/ocultar el panel al hacer clic en el botón
+    iaBtn.addEventListener('click', () => {
+      iaChat.classList.toggle('show');
+    });
+
+    // Cerrar el panel al hacer clic en la "X"
+    iaClose.addEventListener('click', () => {
+      iaChat.classList.remove('show');
+    });
+  });
+</script>
+<script>
+  const darkmodeBtn = document.querySelector('.darkmode-btn');
+
+  darkmodeBtn.addEventListener('click', () => {
+    document.body.classList.toggle('darkmode');
+  });
+</script>
+
+</body>
+</html>
+

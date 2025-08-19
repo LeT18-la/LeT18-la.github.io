@@ -1,0 +1,628 @@
+
+.hero {
+  width: 100%;
+  position: relative;
+}
+
+.color-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 123px;
+  background-color: #C07F5D;
+  z-index: 1; /* Detrás del header */
+}
+
+.navbar {
+  position: relative;
+  z-index: 2; /* Sobre el contenedor naranja */
+  display: flex;
+  justify-content: flex-end; /* Navbar alineada a la derecha */
+  padding: 30px 43px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  position: relative; 
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #FFF9F9; /* Cambiado a blanco */
+  text-decoration: none;
+  padding: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #FFF9F9; 
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  transform: scale(1.1);
+  color: #FFF9F9;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a.activo {
+  position: relative;
+}
+
+.nav-links a.activo::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  bottom: 5px;
+  width: 80%;
+  height: 2px;
+  background-color: #FFF9F9;
+}
+
+.boton-regresar {
+  text-align: left;   /* lo manda a la izquierda */
+  margin: 55px 150px;  /* espacio desde arriba y desde el borde izquierdo */
+}
+
+.btn-regresar {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #C07F5D;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 590;
+  font-size: 17px;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-regresar:hover {
+  background-color: #A66849;
+  transform: scale(1.05);
+} 
+.reproductor-musica {
+  display: flex;
+  justify-content: center;  /* centra horizontalmente */
+  align-items: center;      /* centra verticalmente (si hace falta) */
+  margin: 50px;           /* espacio arriba y abajo */
+}
+
+.reproductor-musica iframe {
+  display: block;
+  margin: 0 auto;           /* asegura que quede centrado */
+  width: 250px;             /* ancho fijo */
+  height: 40px;             /* alto fijo */
+  border: none;             /* sin borde */
+}
+
+/* ==========================
+   FADE-IN AL HACER SCROLL
+========================== */
+.fade-element {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-element.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.about-us, .privacy-policy {
+  max-width: 1200px; 
+  margin: 180px auto 20px; /* Separación del header reducida abajo */
+  padding: 0 40px;
+}
+
+.about-us h2, .privacy-policy h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 23px;
+  color: #3E2C24;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.privacy-policy h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #3E2C24;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.about-us p, .privacy-policy p {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  color: #3E2C24;
+  line-height: 1.7;
+  margin-bottom: 5px; /* Reducido de 15px a 10px para menos separación */
+  text-align: left;
+}
+
+.privacy-policy ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+  list-style-type: disc;
+  color: #3E2C24;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 1.7; /* Igual que los párrafos */
+  padding-left: 20px;
+}
+
+.privacy-policy ul li {
+  margin-bottom: 10px; /* Espacio entre cada ítem */
+}
+
+.spacer {
+  height: 10px; /* Reducido para acercar secciones */
+}
+
+.about-us, .privacy-policy {
+  max-width: 1200px; 
+  margin: 70px auto 10px; /* Reducción del margin-bottom para más cercanía */
+  padding: 0 40px;
+}
+
+.privacy-policy {
+  margin-bottom: 100px; /* Más espacio antes del footer */
+} 
+
+.footer {
+  padding: 30px 50px;
+  background-color: #F4F1EA;
+  
+}
+
+.footer-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.footer-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 19px;
+  color: #C07F5D;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  padding: 15px 19px;
+  transition: transform 0.3s ease;
+}
+
+.footer-btn:hover {
+  transform: scale(1.1);
+}
+
+.footer-btn::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C07F5D;
+  transition: width 0.3s ease;
+}
+
+.footer-btn:hover::after {
+  width: 100%;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 19px;
+  color: #C07F5D;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 12px; 
+  transition: transform 0.3s ease;
+}
+
+.footer-links a:hover {
+  transform: scale(1.1);
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C07F5D;
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social img {
+  width: 28px;
+  height: 28px;
+}
+
+/* Para tablets y pantallas medianas */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 20px 30px;
+    justify-content: center;
+  }
+
+  .nav-links {
+    gap: 25px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .boton-regresar {
+    margin: 40px 20px;
+    text-align: center;
+  }
+
+  .reproductor-musica {
+    margin: 30px 10px;
+  }
+
+  .reproductor-musica iframe {
+    width: 200px;
+    height: 35px;
+  }
+
+  .about-us, .privacy-policy {
+    padding: 0 20px;
+    margin: 60px auto 20px;
+  }
+
+  .about-us h2, .privacy-policy h2 {
+    font-size: 21px;
+  }
+
+  .about-us p, .privacy-policy p,
+  .privacy-policy ul li {
+    font-size: 17px;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* Para móviles pequeños */
+@media (max-width: 576px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .boton-regresar {
+    margin: 30px 10px;
+  }
+
+  .reproductor-musica iframe {
+    width: 180px;
+    height: 30px;
+  }
+
+  .about-us h2, .privacy-policy h2 {
+    font-size: 19px;
+    text-align: center;
+  }
+
+  .about-us p, .privacy-policy p,
+  .privacy-policy ul li {
+    font-size: 16px;
+    text-align: justify;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+/* Ajuste de la lámpara y reproductor para pantallas pequeñas */
+@media (max-width: 768px) {
+  .lampara-img {
+    width: 70px;
+    height: 63px;
+  }
+
+  .reproductor-musica iframe {
+    width: 220px;
+    height: 35px;
+  }
+}
+
+
+.ia-widget {
+  position: fixed; /* Se mueve con el scroll */
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Botón IA */
+.ia-btn {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 14px 20px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Zoom al hover */
+.ia-btn:hover {
+  transform: scale(1.1);
+  background-color: #A66849;
+}
+
+/* Panel de chat oculto inicialmente */
+.ia-chat {
+  display: none;
+  position: fixed; /* Se mantiene visible al hacer scroll */
+  bottom: 70px;   /* Arriba del botón */
+  right: 20px;
+  width: 320px;
+  max-height: 450px;
+  background-color: #FFF9F9;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 10000;
+}
+
+/* Header del chat */
+.ia-chat-header {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+}
+
+.ia-chat-header h4 {
+  margin: 0;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.ia-close {
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Body del chat */
+.ia-chat-body {
+  padding: 15px;
+  font-size: 14px;
+  color: #3E2C24;
+  max-height: 300px; /* Más espacio para el contenido */
+  overflow-y: auto;
+}
+
+.ia-chat-body input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #C07F5D;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Footer del chat */
+.ia-chat-footer {
+  padding: 10px 15px;
+  text-align: right;
+}
+
+.ia-chat-footer button {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 600;
+  cursor: not-allowed;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Animación de aparición */
+.ia-chat.show {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- RESPONSIVE PARA MÓVILES --- */
+@media (max-width: 576px) {
+  .ia-widget {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .ia-chat {
+    width: 90%;       /* Más ancho pero adaptable */
+    max-height: 400px;
+    bottom: 70px;
+    right: 5%;
+  }
+
+  .ia-chat-body {
+    max-height: 250px;
+  }
+
+  .ia-chat-header h4 {
+    font-size: 16px;
+  }
+
+  .ia-btn {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+
+/* Botón Modo Oscuro */
+.dark-mode-toggle {
+  position: fixed;
+  bottom: 90px; /* arriba del botón IA */
+  right: 20px;
+  z-index: 10000;
+}
+
+.dark-mode-toggle button {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+  font-size: 18px;
+  padding: 12px 16px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.dark-mode-toggle button:hover {
+  transform: scale(1.1);
+  background-color: #A66849;
+}
+
+/* Modo oscuro general */
+body.dark-mode {
+  background-color: #2C2B27;
+  color: #E6E1D7;
+}
+
+/* Textos de secciones */
+body.dark-mode .about-us, 
+body.dark-mode .privacy-policy {
+  color: #E6E1D7;
+}
+
+body.dark-mode p, 
+body.dark-mode ul li {
+  color: #E6E1D7;
+}
+
+/* Footer */
+body.dark-mode .footer {
+  background-color: #3A3833;
+  color: #E6E1D7;
+}
+
+body.dark-mode .footer-links a,
+body.dark-mode .footer-btn,
+body.dark-mode .footer-social img {
+  filter: brightness(0) invert(1);
+}
+
+/* Panel de IA */
+body.dark-mode .ia-chat {
+  background-color: #3A3833;
+  color: #E6E1D7;
+}
+
+body.dark-mode .ia-chat-body {
+  color: #E6E1D7;
+}
+
+body.dark-mode .ia-chat-body input {
+  background-color: #2C2B27;
+  color: #E6E1D7;
+  border-color: #C07F5D;
+}
+
+body.dark-mode .ia-chat-header {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+}
+
+body.dark-mode .ia-chat-footer button {
+  background-color: #C07F5D;
+  color: #FFF9F9;
+}
+
+/* Títulos que cambian en modo oscuro */
+.dark-mode .about-us h2,
+.dark-mode .privacy-policy h2,
+.dark-mode .privacy-policy h3 {
+  color: #F4F1EA; /* Un color claro que contraste con fondo oscuro */
+}
+
+/* Párrafos también pueden cambiar */
+.dark-mode .about-us p,
+.dark-mode .privacy-policy p,
+.dark-mode .privacy-policy ul li {
+  color: #EDEDED; /* Texto más claro para leer en fondo oscuro */
+}

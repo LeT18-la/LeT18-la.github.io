@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acerca de Nosotros - Léttre</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="acerca de lettre css.css">
+  <link rel="icon" type="img/icon"  href="https://img.freepik.com/vector-premium/diseno-icono-logotipo-cafe_586739-138.jpg"> 
+</head>
+<body>
+
+  <!-- Header con contenedor naranja detrás -->
+  <header class="hero">
+    <div class="color-bar"></div>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html.html">Inicio</a></li>
+        <li><a href="MENU.html">Menú</a></li>
+        <li><a href="GALERIA.html">Galería</a></li>
+        <li><a href="RESERVAS.html">Reservas</a></li>
+        <li><a href="BIBLIOTECA.html">Biblioteca</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="boton-regresar">
+      <a href="javascript:history.back()" class="btn-regresar">⟵ Regresar</a>
+  </section>
+
+  <div class="reproductor-musica">
+   <iframe src="audio.html"></iframe>
+  </div>
+
+
+  <!-- Sección Sobre Nosotros -->
+  <section class="about-us fade-element">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      Léttre nace de la inspiración en la palabra francesa lettre (letra/carta), como un homenaje a la fuerza de las palabras, las ideas y la belleza en todas sus formas. Somos más que una cafetería: somos una galería viva donde el arte, la literatura y el café se entrelazan.
+    </p>
+    <p>
+      Cada rincón ha sido cuidadosamente curado para ofrecer una experiencia sensorial completa: desde el aroma de un café artesanal hasta la contemplación de obras artísticas que despiertan emociones e invitan a la reflexión.
+    </p>
+    <p>
+      Aquí, el tiempo se desacelera. Léttre es un refugio donde las mentes curiosas se encuentran, donde los libros hablan y donde cada taza de café es una pausa con sentido.
+    </p>
+  </section>
+
+  <div class="spacer"></div>
+
+  <!-- Sección Política de Privacidad -->
+  <section class="privacy-policy fade-element">
+    <h2>Política de Privacidad</h2>
+    <p>
+      En Léttre, valoramos profundamente la privacidad de nuestros visitantes, clientes y colaboradores. Toda la información personal que recopilamos es tratada con confidencialidad, respeto y con fines legítimos y específicos.
+    </p>
+    <h3>1. Recopilación de datos</h3>
+    <p>
+      Podemos recopilar información personal cuando:
+    </p>
+    <ul>
+      <li>Te suscribes a nuestro boletín o agenda cultural.</li>
+      <li>Nos contactas por correo electrónico o formulario en línea.</li>
+      <li>Realizas una reserva o compras en línea (si aplica).</li>
+    </ul>
+    <p>
+      La información puede incluir: nombre, correo electrónico, número telefónico, ciudad, preferencias culturales o literarias (cuando corresponda).
+    </p>
+  </section>
+
+  <!-- JS para efecto fade-in -->
+  <script>
+    const fadeElements = document.querySelectorAll('.fade-element');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    fadeElements.forEach(el => observer.observe(el));
+  </script>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html.html" class="footer-btn inicio">Inicio</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="ACERCA DE LETTRE.html">Acerca de Léttre</a>
+      <a href="GALERIA.html">Galería</a>
+      <a href="MENU.html">Menú</a>
+      <a href="BIBLIOTECA.html">Biblioteca</a>
+      <a href="RESERVAS.html">Reservas</a>
+      <a href="ACERCA DE LETTRE.html">Política de Privacidad</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><img src="https://pbs.twimg.com/media/GyrW7MLXIAYQCMX?format=png&name=large" alt="Instagram"></a>
+      <a href="#"><img src="https://pbs.twimg.com/media/GyrW7M0XAAAgbgR?format=png&name=large" alt="Facebook"></a>
+    </div>
+  </div>
+</footer>
+
+<div class="dark-mode-toggle">
+  <button id="darkModeBtn">🌙</button>
+</div>
+
+<div class="ia-widget">
+  <button class="ia-btn">IA</button>
+
+  <div class="ia-chat">
+    <div class="ia-chat-header">
+      <h4>Mi IA</h4>
+      <span class="ia-close">&times;</span>
+    </div>
+    <div class="ia-chat-body">
+      <p>Bienvenido. Aquí inicia tu conversación (simulada).</p>
+      <input type="text" placeholder="Escribe algo..." disabled>
+    </div>
+    <div class="ia-chat-footer">
+      <button>Enviar</button>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  // Espera a que todo el contenido del DOM esté cargado
+  document.addEventListener('DOMContentLoaded', () => {
+    // Selecciona los elementos del widget
+    const iaBtn = document.querySelector('.ia-btn');
+    const iaChat = document.querySelector('.ia-chat');
+    const iaClose = document.querySelector('.ia-close');
+
+    // Mostrar/ocultar el panel al hacer clic en el botón
+    iaBtn.addEventListener('click', () => {
+      iaChat.classList.toggle('show');
+    });
+
+    // Cerrar el panel al hacer clic en la "X"
+    iaClose.addEventListener('click', () => {
+      iaChat.classList.remove('show');
+    });
+  });
+</script>
+
+<script>
+  // Botón Modo Oscuro
+  const darkModeBtn = document.getElementById('darkModeBtn');
+
+  darkModeBtn.addEventListener('click', () => {
+    document.body.classList.toggle('dark-mode');
+  });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+.reproductor-musica {
+  display: flex;
+  justify-content: center;  /* centra horizontalmente */
+  align-items: center;      /* centra verticalmente (si hace falta) */
+  margin: 20px 0;           /* espacio arriba y abajo */
+}
+
+.reproductor-musica iframe {
+  display: block;
+  margin: 0 auto;           /* asegura que quede centrado */
+  width: 250px;             /* ancho fijo */
+  height: 40px;             /* alto fijo */
+  border: none;             /* sin borde */
+}

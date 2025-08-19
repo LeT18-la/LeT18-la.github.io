@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seccion de libros - Léttre</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="clasicos que perduran css.css">
+  <link rel="icon" type="img/icon"  href="https://img.freepik.com/vector-premium/diseno-icono-logotipo-cafe_586739-138.jpg">
+</head>
+
+<body>
+
+<header class="hero">
+  <nav class="navbar">
+    <div class="logo">
+      <img src="https://pbs.twimg.com/media/GyreGxIW8AM9Pj-?format=png&name=4096x4096" alt="Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html.html">Inicio</a></li>
+      <li><a href="MENU.html">Menú</a></li>
+      <li><a href="GALERIA.html">Galería</a></li>
+      <li><a href="RESERVAS.html">Reservas</a></li>
+      <li><a href="BIBLIOTECA.html" class="activo">Biblioteca</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="biblioteca-banner grande">
+  <div class="fondo-biblioteca"></div>
+  <div class="overlay"></div>
+</section>
+
+<section class="boton-regresar">
+  <a href="javascript:history.back()" class="btn-regresar">⟵ Regresar</a>
+</section>
+
+<section class="lampara">
+  <img src="https://pbs.twimg.com/media/GyreVrqXYAg5fOf?format=png&name=large" alt="Ilustración lámpara" class="lampara-img">
+</section>
+
+<div class="reproductor-musica">
+   <iframe src="audio.html"></iframe>
+</div>
+
+<script>
+  window.addEventListener("scroll", function() {
+    const fondo = document.querySelector(".fondo-biblioteca");
+    let scroll = window.scrollY;
+    fondo.style.transform = `translateY(${scroll * 0.4}px)`;
+  });
+</script>
+
+<section class="texto-biblioteca">
+  <h1 class="typewriter">Clásicos que perduran</h1>
+  <p>Lecturas esenciales que han desafiado el tiempo, las fronteras y las generaciones. En Léttre, creemos que estas obras no solo se leen: se habitan.</p>
+</section>
+
+<!-- Carrusel automático -->
+<section class="biblioteca-carrusel">
+  <div class="carrusel-wrapper">
+
+    <div class="libro">
+      <img src="https://agora.xtec.cat/iescabanyes/wp-content/uploads/usu559/2019/02/orgullo-y-prejuicio.jpg" alt="Orgullo y prejuicio">
+      <h3 class="titulo-libro">Orgullo y prejuicio</h3>
+      <p class="autor-libro">Jane Austen (1813)</p>
+      <p class="descripcion-libro">Temas: amor, clase social, prejuicio, independencia femenina.<br>En la Inglaterra del siglo XIX, Elizabeth Bennet desafía los prejuicios y las barreras sociales.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkZUtSGCNDWFkOXL5nASWXJHBLCQcXx64oYObbYDRvGb3z4Ahjm8B7L3rDZ1DC3cI331hFg7ujkHmqtYQ3Z8TFR7MjJsyUxE3mpL_KtDN8yfCgbZxKWwiputIUbwJXRfrAanfUAPtOEw/s1600/1984.jpg" alt="1984">
+      <h3 class="titulo-libro">1984</h3>
+      <p class="autor-libro">George Orwell (1949)</p>
+      <p class="descripcion-libro">Temas: totalitarismo, vigilancia, libertad.<br>Winston Smith vive bajo un régimen que controla cada aspecto de la vida.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://estaticos.elmundo.es/assets/multimedia/imagenes/2016/12/05/14809608777321.jpg" alt="Matar a un ruiseñor">
+      <h3 class="titulo-libro">Matar a un ruiseñor</h3>
+      <p class="autor-libro">Harper Lee (1960)</p>
+      <p class="descripcion-libro">Temas: racismo, justicia, infancia, ética.<br>Scout narra el juicio de un hombre negro acusado injustamente en el sur de EE. UU.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://www.tornamesa.co/imagenes/9788415/978841561888.GIF" alt="Anna Karénina">
+      <h3 class="titulo-libro">Anna Karénina</h3>
+      <p class="autor-libro">León Tolstói (1878)</p>
+      <p class="descripcion-libro">Temas: amor, sociedad, traición, destino.<br>Anna se enfrenta a la condena social por un amor apasionado.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://proassetspdlcom.cdnstatics2.com/usuaris/libros/fotos/404/original/portada_el-gran-gatsby_francis-scott-fitzgerald_202410151211.jpg" alt="El gran Gatsby">
+      <h3 class="titulo-libro">El gran Gatsby</h3>
+      <p class="autor-libro">F. Scott Fitzgerald (1925)</p>
+      <p class="descripcion-libro">Temas: sueños rotos, amor, riqueza, decadencia.<br>Jay Gatsby organiza fiestas para recuperar un amor perdido.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://libreria-alzofora.com/wp-content/uploads/2024/08/DON-QUIJOTE-DE-LA-MANCHA-188395.jpg" alt="Don Quijote de la Mancha">
+      <h3 class="titulo-libro">Don Quijote de la Mancha</h3>
+      <p class="autor-libro">Miguel de Cervantes (1605/1615)</p>
+      <p class="descripcion-libro">Temas: realidad vs fantasía.<br>Un hidalgo que se cree caballero recorre España junto a Sancho Panza.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://agora.xtec.cat/iescabanyes/wp-content/uploads/usu559/2019/09/978849181332.jpeg" alt="Cumbres borrascosas">
+      <h3 class="titulo-libro">Cumbres borrascosas</h3>
+      <p class="autor-libro">Emily Brontë (1847)</p>
+      <p class="descripcion-libro">Temas: pasión, venganza.<br>La tormentosa relación de Heathcliff y Catherine marca varias generaciones.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://www.otraparte.org/wp-content/uploads/madame-bovary.jpg" alt="Madame Bovary">
+      <h3 class="titulo-libro">Madame Bovary</h3>
+      <p class="autor-libro">Gustave Flaubert (1856)</p>
+      <p class="descripcion-libro">Temas: deseo, frustración.<br>Emma Bovary busca emociones en el lujo y el adulterio.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://images.cdn1.buscalibre.com/fit-in/360x360/ea/1f/ea1fc691874fa49ce341d876a981e2c1.jpg" alt="Crimen y castigo">
+      <h3 class="titulo-libro">Crimen y castigo</h3>
+      <p class="autor-libro">Fiódor Dostoievski (1866)</p>
+      <p class="descripcion-libro">Raskólnikov asesina a una usurera y se enfrenta a la culpa, la paranoia y la búsqueda de redención.</p>
+    </div>
+
+    <div class="libro">
+      <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/4c/4f/4c4fc4695ca447acd3450f0e52b0a7b5.jpg" alt="Ulises">
+      <h3 class="titulo-libro">Ulises</h3>
+      <p class="autor-libro">James Joyce (1922)</p>
+      <p class="descripcion-libro">Temas: conciencia, tiempo.<br>Leopold Bloom recorre Dublín en una Odisea moderna narrada con lenguaje innovador.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="biblioteca-carrusel">
+  <div class="texto-biblioteca">
+    <h1 class="typewriter">Poesías y emociones</h1>
+    <p class="subtitulo-biblioteca">
+      Versos que tocan lo profundo, susurran lo indecible y revelan los pliegues del alma. En Léttre, la poesía es refugio y espejo.
+    </p>
+  </div>
+
+  <div class="carrusel-wrapper">
+    <!-- Libro 1 -->
+    <div class="libro">
+      <img src="https://www.alianzaeditorial.es/imagenes/blog/9788411483414-veinte-poemas-de-amor-y-una-cancion-desesperada.jpg" alt="Veinte poemas de amor y una canción desesperada">
+      <h3 class="titulo-libro">Veinte poemas de amor y una canción desesperada</h3>
+      <p class="autor-libro">Pablo Neruda (1924)</p>
+      <p class="descripcion-libro">Temas: amor, deseo, pérdida, cuerpo. En estos versos jóvenes y sensuales, Neruda entrelaza pasión y vacío, carne y recuerdo.</p>
+    </div>
+
+    <!-- Libro 2 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/736x/df/1a/18/df1a18a6e20a25ce51c656e9a574c41c.jpg" alt="Ariel">
+      <h3 class="titulo-libro">Ariel</h3>
+      <p class="autor-libro">Sylvia Plath (1965)</p>
+      <p class="descripcion-libro">“Ariel” es una obra intensa y luminosa donde Plath explora fragilidad, fuerza y emociones profundas desde una mirada poética.</p>
+    </div>
+
+    <!-- Libro 3 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/736x/7a/be/62/7abe6203791904285a71412887c392a6.jpg" alt="Poesía completa">
+      <h3 class="titulo-libro">Poesía completa</h3>
+      <p class="autor-libro">Alejandra Pizarnik</p>
+      <p class="descripcion-libro">Incluye poemas inéditos, recorriendo la sensibilidad humana; su lenguaje transforma el dolor en belleza y el vacío en resonancia.</p>
+    </div>
+
+    <!-- Libro 4 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/1200x/73/37/61/73376146ca7771903d0d946de6d4e91b.jpg" alt="Al faro">
+      <h3 class="titulo-libro">Al faro</h3>
+      <p class="autor-libro">Virginia Woolf (1927)</p>
+      <p class="descripcion-libro">La familia Ramsay y sus invitados viven tensiones y reflexiones profundas. Woolf retrata poéticamente el tiempo, el yo y las relaciones humanas.</p>
+    </div>
+
+    <!-- Libro 5 -->
+    <div class="libro">
+      <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/b6/a1/b6a1759f2ac08644dfaf12d8a101f496.jpg" alt="Antología poética">
+      <h3 class="titulo-libro">Antología poética</h3>
+      <p class="autor-libro">Alfonsina Storni (1919–1938)</p>
+      <p class="descripcion-libro">Temas: feminismo, amor, rebeldía, libertad. Storni canta el amor y la independencia, una mirada lúcida y valiente que sigue resonando.</p>
+    </div>
+
+    <!-- Libro 6 -->
+    <div class="libro">
+      <img src="https://images.cdn1.buscalibre.com/fit-in/360x360/16/5c/165cdaeec857c1c35a732171aadabc69.jpg" alt="Milk and Honey">
+      <h3 class="titulo-libro">Milk and Honey</h3>
+      <p class="autor-libro">Rupi Kaur (2014)</p>
+      <p class="descripcion-libro">Temas: trauma, sanación, amor propio. Kaur explora heridas y transformación emocional con breves poemas e ilustraciones, poesía íntima contemporánea.</p>
+    </div>
+
+    <!-- Libro 7 -->
+    <div class="libro">
+      <img src="https://images.cdn2.buscalibre.com/fitin/360x360/c6/21/c6218e406c01f8f673f7e9aba2718a6b.jpg" alt="La campana de cristal">
+      <h3 class="titulo-libro">La campana de cristal</h3>
+      <p class="autor-libro">Sylvia Plath (1963)</p>
+      <p class="descripcion-libro">Esther Greenwood enfrenta una profunda crisis emocional. Plath retrata con prosa lírica la angustia, la alienación y la búsqueda de sentido en un mundo exigente.</p>
+    </div>
+
+    <!-- Libro 8 -->
+    <div class="libro">
+      <img src="https://images-na.ssl-images-amazon.com/images/I/81Yw9MHJlZL._AC_UL600_SR600,600_.jpg" alt="Devotions">
+      <h3 class="titulo-libro">Devotions</h3>
+      <p class="autor-libro">Mary Oliver (2017)</p>
+      <p class="descripcion-libro">Temas: naturaleza, vida cotidiana, espiritualidad. Oliver encuentra poesía en lo simple y su mirada amorosa inspira gratitud y asombro.</p>
+    </div>
+  </div>
+</section>
+
+<section class="biblioteca-carrusel">
+  <div class="texto-biblioteca">
+    <h1 class="typewriter">Filosofía suave</h1>
+    <p class="subtitulo-biblioteca">
+      Reflexiones que acompañan. Pensar puede ser también un acto de calma.
+    </p>
+  </div>
+
+  <div class="carrusel-wrapper">
+    <!-- Libro 1 -->
+    <div class="libro">
+      <img src="https://m.media-amazon.com/images/I/61e+DyYMAaL._UF894,1000_QL80_.jpg" alt="Ética para Amador">
+      <h3 class="titulo-libro">Ética para Amador</h3>
+      <p class="autor-libro">Fernando Savater (1991)</p>
+      <p class="descripcion-libro">Temas: ética, moral, responsabilidad, libertad. Savater introduce a los jóvenes en la ética, reflexionando sobre la libertad y las decisiones que moldean la vida.</p>
+    </div>
+
+    <!-- Libro 2 -->
+    <div class="libro">
+      <img src="https://pdlibroscol.cdnstatics2.com/usuaris/libros/thumbs/b31ed0df-c334-45c3-8a5a-c07314aa1dfd/d_360_620/189492_pequeno-tratado-de-las-grandes-virtudes_9788449329517.webp" alt="Pequeño tratado de las grandes virtudes">
+      <h3 class="titulo-libro">Pequeño tratado de las grandes virtudes</h3>
+      <p class="autor-libro">André Comte-Sponville (2008)</p>
+      <p class="descripcion-libro">Temas: virtudes, filosofía práctica, ética, felicidad. Una guía concisa sobre virtudes esenciales, combinando reflexión filosófica y consejos prácticos para vivir con sentido.</p>
+    </div>
+
+    <!-- Libro 3 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/736x/cb/1f/57/cb1f577817a76fb5492f8c0413da508f.jpg" alt="El arte de la calma interior">
+      <h3 class="titulo-libro">El arte de la calma interior</h3>
+      <p class="autor-libro">Epicuro (siglo IV a.C.; moderna edición)</p>
+      <p class="descripcion-libro">Temas: felicidad, tranquilidad, ética, filosofía griega. Epicuro enseña cómo alcanzar serenidad y placer auténtico a través del autocontrol y la amistad.</p>
+    </div>
+
+    <!-- Libro 4 -->
+    <div class="libro">
+      <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1679673276i/123727549.jpg" alt="El arte de perder el tiempo">
+      <h3 class="titulo-libro">El arte de perder el tiempo</h3>
+      <p class="autor-libro">Domenico De Masi (1998)</p>
+      <p class="descripcion-libro">Temas: ocio, creatividad, productividad, filosofía del tiempo. De Masi invita a reconsiderar el tiempo libre como fuente de creatividad y reflexión, cuestionando la obsesión moderna por la productividad.</p>
+    </div>
+
+    <!-- Libro 5 -->
+    <div class="libro">
+      <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/08/96/0896982f86002e84d66b64fe445d33d2.jpg" alt="Sobre la belleza">
+      <h3 class="titulo-libro">Sobre la belleza</h3>
+      <p class="autor-libro">Zadie Smith (2005)</p>
+      <p class="descripcion-libro">Temas: sociedad, cultura, estética, identidad. Explora la percepción de la belleza, tensiones culturales y conflictos personales, reflexionando sobre lo que valoramos en la vida cotidiana.</p>
+    </div>
+
+    <!-- Libro 6 -->
+    <div class="libro">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_812392-CBT69454248316_052023-O.webp" alt="Meditaciones">
+      <h3 class="titulo-libro">Meditaciones</h3>
+      <p class="autor-libro">Marco Aurelio (siglo II; moderna edición)</p>
+      <p class="descripcion-libro">Temas: estoicismo, introspección, sabiduría, ética. Reflexiones personales sobre virtud, disciplina y aceptación del destino, una guía atemporal de filosofía práctica.</p>
+    </div>
+
+    <!-- Libro 7 -->
+    <div class="libro">
+      <img src="https://m.media-amazon.com/images/I/81nzjWW5FFL._UF894,1000_QL80_.jpg" alt="Siddhartha">
+      <h3 class="titulo-libro">Siddhartha</h3>
+      <p class="autor-libro">Hermann Hesse (1922)</p>
+      <p class="descripcion-libro">Temas: espiritualidad, búsqueda personal, autoconocimiento. La historia de Siddhartha, un joven en búsqueda de la iluminación, que aprende sobre amor, sufrimiento y sabiduría interior.</p>
+    </div>
+
+    <!-- Libro 8 -->
+    <div class="libro">
+      <img src="https://imagessl4.casadellibro.com/a/l/s5/14/9788425423314.webp" alt="El hombre en busca de sentido">
+      <h3 class="titulo-libro">El hombre en busca de sentido</h3>
+      <p class="autor-libro">Viktor Frankl (1946)</p>
+      <p class="descripcion-libro">Temas: psicología, resiliencia, propósito, filosofía existencial. Frankl relata su experiencia en campos de concentración y muestra cómo encontrar sentido y propósito aun en el sufrimiento extremo.</p>
+    </div>
+
+    <!-- Libro 9 -->
+    <div class="libro">
+      <img src="https://images.cdn1.buscalibre.com/fitin/360x360/f0/54/f054cddb9d7dddea53d32317d661ab18.jpg" alt="Cartas a un joven poeta">
+      <h3 class="titulo-libro">Cartas a un joven poeta</h3>
+      <p class="autor-libro">Rainer Maria Rilke (1929)</p>
+      <p class="descripcion-libro">Temas: escritura, creatividad, introspección. Una serie de cartas con consejos sobre la vida y la poesía, ofreciendo guía para enfrentar la incertidumbre y la soledad.</p>
+    </div>
+
+    <!-- Libro 10 -->
+    <div class="libro">
+      <img src="https://images-na.ssl-images-amazon.com/images/I/81Yw9MHJlZL._AC_UL600_SR600,600_.jpg" alt="Walden">
+      <h3 class="titulo-libro">Walden</h3>
+      <p class="autor-libro">Henry David Thoreau (1854)</p>
+      <p class="descripcion-libro">Temas: naturaleza, simplicidad, autoconocimiento. Thoreau narra su experiencia viviendo en contacto con la naturaleza, reflexionando sobre la simplicidad y la independencia.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="biblioteca-carrusel">
+  <div class="texto-biblioteca">
+    <h1 class="typewriter">Ficción ilustrada</h1>
+    <p class="subtitulo-biblioteca">
+      Donde las palabras se dibujan y los dibujos cuentan.
+    </p>
+  </div>
+
+  <div class="carrusel-wrapper">
+    <!-- Libro 1 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/736x/23/ad/78/23ad78dc0c33e45dc06f03664279ff02.jpg" alt="El Principito">
+      <h3 class="titulo-libro">El Principito</h3>
+      <p class="autor-libro">Antoine de Saint‑Exupéry (1943)</p>
+      <p class="descripcion-libro">Temas: amistad, infancia, filosofía, imaginación. Un piloto perdido en el desierto se encuentra con un pequeño príncipe que viaja de planeta en planeta, explorando la esencia de la vida y la amistad.</p>
+    </div>
+
+    <!-- Libro 2 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/1200x/e2/2d/13/e22d13743b597fff1c0ca3c572b1a0e5.jpg" alt="Cuentos ilustrados de Poe">
+      <h3 class="titulo-libro">Cuentos ilustrados de Poe</h3>
+      <p class="autor-libro">Edgar Allan Poe / Benjamin Lacombe (varios años)</p>
+      <p class="descripcion-libro">Temas: misterio, terror, imaginación, estética visual. Una selección de cuentos acompañados de ilustraciones de Lacombe que intensifican la atmósfera oscura y poética de los relatos.</p>
+    </div>
+
+    <!-- Libro 3 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/736x/6b/61/d5/6b61d56db93a5b14f4f7a93d03c1821c.jpg" alt="Alice’s Adventures in Wonderland">
+      <h3 class="titulo-libro">Alice’s Adventures in Wonderland</h3>
+      <p class="autor-libro">Lewis Carroll (1865)</p>
+      <p class="descripcion-libro">Temas: fantasía, imaginación, absurdo, identidad. Las aventuras de Alicia en un mundo mágico lleno de personajes extravagantes y juegos de lógica que cuestionan la realidad.</p>
+    </div>
+
+    <!-- Libro 4 -->
+    <div class="libro">
+      <img src="https://i.pinimg.com/1200x/39/27/aa/3927aa9468919a74b05709c7f37c24b5.jpg" alt="Coraline">
+      <h3 class="titulo-libro">Coraline</h3>
+      <p class="autor-libro">Neil Gaiman (2002)</p>
+      <p class="descripcion-libro">Temas: fantasía oscura, valentía, familia, imaginación. Coraline descubre un mundo paralelo inquietante y debe enfrentar sus miedos para regresar a su vida real.</p>
+    </div>
+
+    <!-- Libro 5 -->
+    <div class="libro">
+      <img src="https://m.media-amazon.com/images/I/517BQ57WHML._UF1000,1000_QL80_.jpg" alt="El oso">
+      <h3 class="titulo-libro">El oso</h3>
+      <p class="autor-libro">Raymond Briggs (1998)</p>
+      <p class="descripcion-libro">Temas: familia, emociones, humor, vida cotidiana. Un relato ilustrado que combina ternura y humor siguiendo la vida de un oso y su interacción con el mundo humano.</p>
+    </div>
+
+    <!-- Libro 6 -->
+    <div class="libro">
+      <img src="https://booksofwonder.com/cdn/shop/files/Journey2_1024x1024.jpg?v=1708706479" alt="Journey">
+      <h3 class="titulo-libro">Journey</h3>
+      <p class="autor-libro">Aaron Becker (2013)</p>
+      <p class="descripcion-libro">Temas: aventura, imaginación, exploración, silencio narrativo. Una historia contada solo con imágenes donde una niña emprende un viaje mágico a través de paisajes fantásticos.</p>
+    </div>
+
+    <!-- Libro 7 -->
+    <div class="libro">
+      <img src="https://m.media-amazon.com/images/I/61ofTM2H9tL._UF1000,1000_QL80_.jpg" alt="Lost in Translation">
+      <h3 class="titulo-libro">Lost in Translation</h3>
+      <p class="autor-libro">Ella Frances Sanders / artista (2014)</p>
+      <p class="descripcion-libro">Temas: lenguaje, cultura, emoción, ilustración. Colección de palabras intraducibles acompañadas de ilustraciones que capturan su significado y emoción profunda.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="biblioteca-carrusel">
+  <div class="texto-biblioteca">
+    <h1 class="typewriter">Autores que inspiran</h1>
+    <p class="subtitulo-biblioteca">
+      Voces únicas que conectan emociones, ideas y nuevos comienzos.
+    </p>
+  </div>
+
+  <div class="carrusel-wrapper">
+    <!-- Libro 1 -->
+    <div class="libro">
+      <img src="https://proassets.planetadelibros.cl/usuaris/libros/thumbs/9a7c9e7c-e565-4d4e-a728-2d401d817bb2/d_1200_1200/422815_portada_la-elegancia-del-erizo_muriel-barbery_202412040959.webp" alt="La elegancia del erizo">
+      <h3 class="titulo-libro">La elegancia del erizo</h3>
+      <p class="autor-libro">Muriel Barbery (2006)</p>
+      <p class="descripcion-libro">Temas: filosofía, clase social, amistad, belleza cotidiana. Renée y Paloma esconden su inteligencia y sensibilidad; un nuevo inquilino cambia sus vidas revelando la belleza en lo cotidiano.</p>
+    </div>
+
+    <!-- Libro 2 -->
+    <div class="libro">
+      <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/2d/3f/2d3ffa381a03476087d518a459cc13b7.jpg" alt="Mujer en punto cero">
+      <h3 class="titulo-libro">Mujer en punto cero</h3>
+      <p class="autor-libro">Nawal El Saadawi (1975)</p>
+      <p class="descripcion-libro">Temas: feminismo, opresión, violencia, resistencia. La vida de Firdaus revela los abusos sufridos y la lucha por la autonomía femenina.</p>
+    </div>
+
+    <!-- Libro 3 -->
+    <div class="libro">
+      <img src="https://images.cdn1.buscalibre.com/fit-in/520x520/96/54/9654d259168a267df99b2a2b495e0291.jpg" alt="Cuentos y poemas">
+      <h3 class="titulo-libro">Cuentos y poemas</h3>
+      <p class="autor-libro">Clarice Lispector (varios)</p>
+      <p class="descripcion-libro">Temas: introspección, emociones, lenguaje poético. Una colección que refleja la profundidad de los pensamientos y sentimientos de Lispector a través de cuentos y poemas.</p>
+    </div>
+
+    <!-- Libro 4 -->
+    <div class="libro">
+      <img src="https://www.alianzaeditorial.es/imagenes/libros/grande/9788413627014-orlando-edicion-ilustrada.jpg" alt="Orlando">
+      <h3 class="titulo-libro">Orlando</h3>
+      <p class="autor-libro">Virginia Woolf (1928)</p>
+      <p class="descripcion-libro">Temas: identidad de género, tiempo, amor, literatura. Orlando atraviesa siglos y cambia de género, reflexionando sobre identidad y transformación personal.</p>
+    </div>
+
+    <!-- Libro 5 -->
+    <div class="libro">
+      <img src="https://cms.anagrama-ed.es/uploads/media/portadas/0001/15/3795684202a708af7f1ddb75a5481e4313b171b6.jpeg" alt="El dios de las pequeñas cosas">
+      <h3 class="titulo-libro">El dios de las pequeñas cosas</h3>
+      <p class="autor-libro">Arundhati Roy (1997)</p>
+      <p class="descripcion-libro">Temas: amor prohibido, familia, sociedad, India. Dos gemelos enfrentan las consecuencias de un amor prohibido y las complejidades de sus relaciones familiares.</p>
+    </div>
+
+    <!-- Libro 6 -->
+    <div class="libro">
+      <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/ec/3d/ec3d3a070565998ad41670d8d6d05d6d.jpg" alt="La casa de los espíritus">
+      <h3 class="titulo-libro">La casa de los espíritus</h3>
+      <p class="autor-libro">Isabel Allende (1982)</p>
+      <p class="descripcion-libro">Temas: realismo mágico, historia, familia, política. A través de cuatro generaciones, la familia Trueba enfrenta amores, traiciones y luchas políticas en un Chile marcado por cambios sociales.</p>
+    </div>
+
+    <!-- Libro 7 -->
+    <div class="libro">
+      <img src="https://proassets.planetadelibros.com.co/usuaris/libros/fotos/402/original/401512_portada_el-alquimista_barry-kitson_202404031526.jpg" alt="El Alquimista">
+      <h3 class="titulo-libro">El Alquimista</h3>
+      <p class="autor-libro">Paulo Coelho (1988)</p>
+      <p class="descripcion-libro">Temas: búsqueda personal, sueños, destino, superación. Santiago, un joven pastor andaluz, emprende un viaje en busca de un tesoro oculto y descubre lecciones sobre la vida y el amor.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="biblioteca-carrusel">
+  <div class="texto-biblioteca">
+    <h1 class="typewriter">Viajes y memorias</h1>
+    <p class="subtitulo-biblioteca">
+      Explora rutas reales e imaginarias. Cada historia es una transformación.
+    </p>
+  </div>
+
+  <div class="carrusel-wrapper">
+    <!-- Libro 1 -->
+    <div class="libro">
+      <img src="https://www.loqueleo.com/co/uploads/2021/01/la-odisea-1.JPG" alt="La Odisea">
+      <h3 class="titulo-libro">La Odisea</h3>
+      <p class="autor-libro">Homero (Antiguo)</p>
+      <p class="descripcion-libro">Temas: aventuras, viajes, heroísmo, mitología. La épica travesía de Ulises de regreso a Ítaca, enfrentando monstruos, dioses y desafíos que ponen a prueba su ingenio y resistencia.</p>
+    </div>
+
+    <!-- Libro 2 -->
+    <div class="libro">
+      <img src="https://cms.anagrama-ed.es/uploads/media/portadas/0001/23/thumb_22412_portadas_big.jpeg" alt="En el camino">
+      <h3 class="titulo-libro">En el camino</h3>
+      <p class="autor-libro">Jack Kerouac (1957)</p>
+      <p class="descripcion-libro">Temas: libertad, juventud, descubrimiento, carretera. La novela retrata los viajes de Sal Paradise y Dean Moriarty por Estados Unidos, explorando la búsqueda de identidad y experiencias intensas.</p>
+    </div>
+
+    <!-- Libro 3 -->
+    <div class="libro">
+      <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1349042373i/2365573.jpg" alt="Comer, rezar, amar">
+      <h3 class="titulo-libro">Comer, rezar, amar</h3>
+      <p class="autor-libro">Elizabeth Gilbert (2006)</p>
+      <p class="descripcion-libro">Temas: viaje interior, autoconocimiento, espiritualidad, amor. Tras un divorcio, la autora recorre Italia, India e Indonesia, encontrando placer, paz y equilibrio emocional mientras descubre el significado de su vida.</p>
+    </div>
+
+    <!-- Libro 4 -->
+    <div class="libro">
+      <img src="https://m.media-amazon.com/images/I/41KOFbbs8BL._UF1000,1000_QL80_.jpg" alt="El arte de viajar">
+      <h3 class="titulo-libro">El arte de viajar</h3>
+      <p class="autor-libro">Alain de Botton (2002)</p>
+      <p class="descripcion-libro">Temas: filosofía, viaje, contemplación, percepción. Reflexiones filosóficas sobre los viajes y cómo influyen en nuestra manera de ver el mundo, combinando anécdotas personales con teoría literaria y cultural.</p>
+    </div>
+
+    <!-- Libro 5 -->
+    <div class="libro">
+      <img src="https://www.tornamesa.co/imagenes/9789588/978958882052.GIF" alt="Viaje al Tíbet">
+      <h3 class="titulo-libro">Viaje al Tíbet</h3>
+      <p class="autor-libro">Alexandra David-Néel (1927)</p>
+      <p class="descripcion-libro">Temas: exploración, espiritualidad, cultura, aventura. La autora narra su arriesgada travesía por el Tíbet, su encuentro con lamas y monasterios, y la inmersión en la cultura y prácticas espirituales locales.</p>
+    </div>
+
+    <!-- Libro 6 -->
+    <div class="libro">
+      <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/10/52/10523847848666428ba79d1dcd8556da.jpg" alt="Los viajes de Gulliver">
+      <h3 class="titulo-libro">Los viajes de Gulliver</h3>
+      <p class="autor-libro">Jonathan Swift (1726)</p>
+      <p class="descripcion-libro">Temas: viajes, sátira, crítica social, aventura. Lemuel Gulliver narra sus extraordinarios viajes a tierras fantásticas, donde descubre sociedades extrañas y reflexiona sobre la naturaleza humana, política y moral.</p>
+    </div>
+
+    <!-- Libro 7 -->
+    <div class="libro">
+      <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/10/52/10523847848666428ba79d1dcd8556da.jpg" alt="Memorias de Adriano">
+      <h3 class="titulo-libro">Memorias de Adriano</h3>
+      <p class="autor-libro">Marguerite Yourcenar (1951)</p>
+      <p class="descripcion-libro">Temas: historia, reflexión, poder, memoria. Ficción histórica en primera persona que narra la vida del emperador romano Adriano, sus reflexiones sobre el poder, la filosofía y la fugacidad de la vida.</p>
+    </div>
+
+    <!-- Libro 8 -->
+    <div class="libro">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvaQVW37wRZgyAoznIIFnE-McepRSQM3reeg&s" alt="En el Amazonas">
+      <h3 class="titulo-libro">En el Amazonas</h3>
+      <p class="autor-libro">Henry Walter Bates (1863)</p>
+      <p class="descripcion-libro">Temas: exploración, naturaleza, ciencia, aventura. Relato del viaje científico por la selva amazónica, describiendo la fauna, flora y desafíos de la región, así como la pasión por el descubrimiento natural.</p>
+    </div>
+
+    <!-- Libro 9 -->
+    <div class="libro">
+      <img src="https://b2clibrerianacional.vtexassets.com/arquivos/ids/278804/Portada.webp?v=638645562313230000" alt="La playa">
+      <h3 class="titulo-libro">La playa</h3>
+      <p class="autor-libro">Alex Garland (1996)</p>
+      <p class="descripcion-libro">Temas: aventura, utopía, supervivencia, sociedad. Un joven viajero descubre una isla paradisíaca en Tailandia, pero pronto se enfrenta a secretos, conflictos y la fragilidad de su utopía soñada.</p>
+    </div>
+
+    <!-- Libro 10 -->
+    <div class="libro">
+      <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/10/52/10523847848666428ba79d1dcd8556da.jpg" alt="Diarios de motocicleta">
+      <h3 class="titulo-libro">Diarios de motocicleta</h3>
+      <p class="autor-libro">Ernesto Che Guevara (1952)</p>
+      <p class="descripcion-libro">Temas: viaje, juventud, descubrimiento, América Latina. Crónica del viaje de Guevara por Sudamérica en motocicleta, donde descubre la realidad social del continente y su despertar político y humano.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="fantasia-aventura">
+  <!-- Título de la sección Fantasía y aventura -->
+  <div class="titulo-seccion">
+   <h1 class="titulo-principal">Fantasía y aventura</h1>
+   <p class="subtitulo-principal">Universos mágicos, batallas épicas y viajes imposibles.</p>
+  </div>
+
+  <div class="biblioteca-carrusel">
+    <div class="carrusel-wrapper">
+      <!-- Libro 1 -->
+      <div class="libro">
+        <img src="https://i.pinimg.com/1200x/a9/a8/a5/a9a8a5cf8b02475c9ddeda484c6e2e27.jpg" alt="La Biblia de los Caídos">
+        <h2 class="titulo-libro">La Biblia de los Caídos</h2>
+        <p class="autor-libro">Fernando Trujillo (2011)</p>
+        <p class="descripcion-libro">Un mundo donde la magia, los ángeles caídos y la corrupción se entrelazan, mientras los personajes enfrentan secretos oscuros y dilemas morales.</p>
+      </div>
+      <!-- Libro 2 -->
+      <div class="libro">
+        <img src="https://imagessl0.casadellibro.com/a/l/s5/80/9788418483080.webp" alt="Stranger">
+        <h2 class="titulo-libro">Stranger</h2>
+        <p class="autor-libro">Alex Mirez (2021)</p>
+        <p class="descripcion-libro">Un joven descubre habilidades extraordinarias y secretos ocultos que amenazan su vida y la de quienes ama en un entorno moderno y peligroso.</p>
+      </div>
+      <!-- Libro 3 -->
+      <div class="libro">
+        <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/b5/e4/b5e4f0f82c7df83d073462f6dea866ad.jpg" alt="Cazadores de Sombras">
+        <h2 class="titulo-libro">Cazadores de Sombras</h2>
+        <p class="autor-libro">Cassandra Clare (2007)</p>
+        <p class="descripcion-libro">Clary Fray descubre que pertenece a una familia de cazadores de sombras y se ve inmersa en un mundo oculto de demonios y secretos familiares.</p>
+      </div>
+      <!-- Libro 4 -->
+      <div class="libro">
+        <img src="https://www.tornamesa.co/imagenes/9781400/978140033478.GIF" alt="Las Crónicas de Narnia">
+        <h2 class="titulo-libro">Las Crónicas de Narnia</h2>
+        <p class="autor-libro">C.S. Lewis (1950-1956)</p>
+        <p class="descripcion-libro">Los hermanos Pevensie descubren un mundo mágico llamado Narnia, donde animales parlantes y criaturas fantásticas viven aventuras épicas, enfrentan desafíos y aprenden lecciones sobre valor, lealtad y sacrificio.</p>
+      </div>
+      <!-- Libro 5 -->
+      <div class="libro">
+        <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/e4/c5/e4c536e911cfd6f4b42c6d48f1c007a5.jpg" alt="Los jóvenes de la élite">
+        <h2 class="titulo-libro">Los jóvenes de la élite</h2>
+        <p class="autor-libro">Marie Lu (2014)</p>
+        <p class="descripcion-libro">En un mundo marcado por traumas y poderes especiales, los jóvenes deben enfrentar desafíos de supervivencia, traición y el poder que los distingue del resto.</p>
+      </div>
+      <!-- Libro 6 -->
+      <div class="libro">
+        <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/8d/29/8d293206bde8649226b8881791aa69d9.jpg" alt="La ciudad de los fantasmas">
+        <h2 class="titulo-libro">La ciudad de los fantasmas</h2>
+        <p class="autor-libro">Victoria Schwab (2018)</p>
+        <p class="descripcion-libro">Addie descubre que puede ver fantasmas y se enfrenta a misterios sobrenaturales en su ciudad, aprendiendo a equilibrar lo cotidiano con lo paranormal.</p>
+      </div>
+      <!-- Libro 7 -->
+      <div class="libro">
+        <img src="https://pictures.abebooks.com/isbn/9780385737944-us.jpg" alt="Maze Runner">
+        <h2 class="titulo-libro">Maze Runner</h2>
+        <p class="autor-libro">James Dashner (2009)</p>
+        <p class="descripcion-libro">Thomas despierta sin recuerdos en un lugar llamado el Claro, rodeado por un laberinto gigantesco y peligroso. Debe descubrir los secretos del lugar y sobrevivir enfrentando misterios y desafíos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="romance-juvenil"> 
+  <!-- Título de la sección Romance juvenil -->
+  <div class="titulo-seccion">
+    <h1 class="titulo-principal">Romance juvenil</h1>
+    <p class="subtitulo-principal">Relaciones intensas, dilemas inolvidables y emociones jóvenes que marcan.</p>
+  </div>
+
+  <div class="biblioteca-carrusel">
+    <div class="carrusel-wrapper">
+      <!-- Libro 1 -->
+      <div class="libro">
+        <img src="https://i.pinimg.com/736x/9c/69/4f/9c694f496ed7d64293b3d728d432b639.jpg" alt="Una perfecta confusión">
+        <h2 class="titulo-libro">Una perfecta confusión</h2>
+        <p class="autor-libro">América Rodas (2021)</p>
+        <p class="descripcion-libro">Una historia de amor que comienza con malentendidos y confusiones, explorando las emociones intensas de los jóvenes en sus relaciones y decisiones.</p>
+      </div>
+      <!-- Libro 2 -->
+      <div class="libro">
+        <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/1e/e1/1ee1ec072b8348e590244cdd6f4599f5.jpg" alt="After">
+        <h2 class="titulo-libro">After</h2>
+        <p class="autor-libro">Anna Todd (2013)</p>
+        <p class="descripcion-libro">Tessa y Hardin viven un romance lleno de altibajos, pasión y secretos que pondrán a prueba su relación y crecimiento personal.</p>
+      </div>
+      <!-- Libro 3 -->
+      <div class="libro">
+        <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/8f/0e/8f0e0e016476d6925ecd92326b33bfcb.jpg" alt="Culpa mía">
+        <h2 class="titulo-libro">Culpa mía</h2>
+        <p class="autor-libro">Mercedes Ron (2017)</p>
+        <p class="descripcion-libro">Una historia de romance y descubrimiento personal marcada por conflictos emocionales, relaciones intensas y dilemas adolescentes.</p>
+      </div>
+      <!-- Libro 4 -->
+      <div class="libro">
+        <img src="https://m.media-amazon.com/images/I/61X5LXiJAFL._UF1000,1000_QL80_.jpg" alt="Éxodo">
+        <h2 class="titulo-libro">Éxodo</h2>
+        <p class="autor-libro">Anissa B. Damon (2010)</p>
+        <p class="descripcion-libro">Un viaje lleno de emociones, decisiones difíciles y relaciones que ponen a prueba la fortaleza y resiliencia de los personajes.</p>
+      </div>
+      <!-- Libro 5 -->
+      <div class="libro">
+        <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/94/fa/94faa720e69b165d39a698d6c170a5e2.jpg" alt="Perfectos mentirosos">
+        <h2 class="titulo-libro">Perfectos mentirosos</h2>
+        <p class="autor-libro">Alex Mirez (2019)</p>
+        <p class="descripcion-libro">Entre secretos y engaños, dos jóvenes navegan por relaciones caóticas y emociones intensas que cambiarán su perspectiva del amor.</p>
+      </div>
+      <!-- Libro 6 -->
+      <div class="libro">
+        <img src="https://www.penguinlibros.com/co/2227124/boulevard-libro-1.jpg" alt="Boulevard">
+        <h2 class="titulo-libro">Boulevard</h2>
+        <p class="autor-libro">Flor M. Salvador (2020)</p>
+        <p class="descripcion-libro">Amor, traiciones y decisiones que marcan a los jóvenes protagonistas mientras exploran los límites de sus emociones y relaciones.</p>
+      </div>
+      <!-- Libro 7 -->
+      <div class="libro">
+        <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/3b/53/3b5315d10944329a94c159b0d6c12384.jpg" alt="Cartas para Abril">
+        <h2 class="titulo-libro">Cartas para Abril</h2>
+        <p class="autor-libro">Paula Ramos (2016)</p>
+        <p class="descripcion-libro">Un intercambio de cartas que descubre secretos, emociones profundas y conflictos adolescentes en un romance inolvidable.</p>
+      </div>
+      <!-- Libro 8 -->
+      <div class="libro">
+        <img src="https://proassetspdlcom.cdnstatics2.com/usuaris/libros/fotos/296/original/portada_todo-lo-que-nunca-fuimos_alice-kellen_202008311059.jpg" alt="Todo lo que nunca fuimos">
+        <h2 class="titulo-libro">Todo lo que nunca fuimos</h2>
+        <p class="autor-libro">Alice Kellen (2019)</p>
+        <p class="descripcion-libro">Una historia de recuerdos, amor y reconciliación que muestra la intensidad de las emociones jóvenes y las decisiones que marcan la vida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="boton-regresar">
+  <a href="javascript:history.back()" class="btn-regresar">⟵ Regresar</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html.html" class="footer-btn inicio">Inicio</a>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="ACERCA DE LETTRE.html">Acerca de Léttre</a>
+      <a href="GALERIA.html">Galería</a>
+      <a href="MENU.html">Menú</a>
+      <a href="BIBLIOTECA.html">Biblioteca</a>
+      <a href="RESERVAS.html">Reservas</a>
+      <a href="ACERCA DE LETTRE.html">Política de Privacidad</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><img src="https://pbs.twimg.com/media/GyrW7MLXIAYQCMX?format=png&name=large" alt="Instagram"></a>
+      <a href="#"><img src="https://pbs.twimg.com/media/GyrW7M0XAAAgbgR?format=png&name=large" alt="Facebook"></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Script para duplicar libros y crear loop infinito -->
+<script>
+  const carrusel = document.querySelector('.carrusel-wrapper');
+  carrusel.innerHTML += carrusel.innerHTML;
+</script>
+
+
+<div class="ia-widget">
+  <button class="ia-btn">IA</button>
+
+  <div class="ia-chat">
+    <div class="ia-chat-header">
+      <h4>Mi IA</h4>
+      <span class="ia-close">&times;</span>
+    </div>
+    <div class="ia-chat-body">
+      <p>Bienvenido. Aquí inicia tu conversación (simulada).</p>
+      <input type="text" placeholder="Escribe algo..." disabled>
+    </div>
+    <div class="ia-chat-footer">
+      <button>Enviar</button>
+    </div>
+  </div>
+</div>
+
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Selecciona los elementos del widget
+    const iaBtn = document.querySelector('.ia-btn');
+    const iaChat = document.querySelector('.ia-chat');
+    const iaClose = document.querySelector('.ia-close');
+
+
+    iaBtn.addEventListener('click', () => {
+      iaChat.classList.toggle('show');
+    });
+
+    // Cerrar el panel al hacer clic en la "X"
+    iaClose.addEventListener('click', () => {
+      iaChat.classList.remove('show');
+    });
+  });
+</script>
+
+</body>
+</html>
